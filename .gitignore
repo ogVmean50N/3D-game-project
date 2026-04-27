@@ -1,0 +1,96 @@
+# =========================
+# 🎮 Unity Generated Folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# =========================
+# 📦 Asset Store Tools
+# =========================
+**/Assets/AssetStoreTools*
+**/assets/assetstoretools*
+
+# =========================
+# 🔧 IDE / Editor Files
+# =========================
+.vs/
+.vscode/
+.idea/
+.gradle/
+.consulo/
+
+# =========================
+# 🧾 Solution / Project Files
+# =========================
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# =========================
+# 🧠 Unity Metadata Noise
+# =========================
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# =========================
+# 📱 Build Files
+# =========================
+*.apk
+*.aab
+*.app
+*.unitypackage
+
+# =========================
+# 🌍 OS Generated Files
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# 📡 Addressables / Streaming
+# =========================
+**/Assets/AddressableAssetsData/*/*.bin*
+**/Assets/StreamingAssets/aa.meta
+**/Assets/StreamingAssets/*/aa/*
+
+# =========================
+# 🔐 Private / Crash Files
+# =========================
+*.private
+*.private.meta
+^*.private.[0-9]+$
+^*.private.[0-9]+.meta$
+sysinfo.txt
+crashlytics-build.properties
+
+# =========================
+# 🚫 LARGE SOURCE FILES (IMPORTANT)
+# =========================
+*.psd
+*.tga
+*.blend
+*.fbx
+
+# ⚠️ Optional (only if huge textures exist)
+# Uncomment if needed:
+# *.png
+# *.jpg
